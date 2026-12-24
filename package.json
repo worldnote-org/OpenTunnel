@@ -8,7 +8,7 @@
   "icon": "assets/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/worldnote-org/OpenTunnel.git"
+    "url": "https://github.com/worldnote-org/worldnote-tunnel.git"
   },
   "engines": {
     "vscode": "^1.85.0"
@@ -234,7 +234,7 @@
   },
   "dependencies": {},
   "bugs": {
-    "url": "https://github.com/worldnote-org/OpenTunnel/issues"
+    "url": "https://github.com/worldnote-org/worldnote-tunnel/issues"
   },
-  "homepage": "https://github.com/worldnote-org/OpenTunnel#readme"
+  "homepage": "https://github.com/worldnote-org/worldnote-tunnel#readme"
 }

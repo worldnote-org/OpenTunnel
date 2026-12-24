@@ -47,8 +47,8 @@ Enhancement suggestions are tracked as GitHub issues. When creating an enhanceme
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/opentunnel-vscode.git
-cd opentunnel-vscode
+git clone https://github.com/YOUR_USERNAME/worldnote-tunnel.git
+cd worldnote-tunnel
 
 # Install dependencies
 npm install

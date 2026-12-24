@@ -58,8 +58,8 @@ code --install-extension worldnote-tunnel-2.0.0.vsix
 ### From Source
 
 ```bash
-git clone https://github.com/worldnote-org/OpenTunnel
-cd OpenTunnel
+git clone https://github.com/worldnote-org/worldnote-tunnel
+cd worldnote-tunnel
 npm install
 npm run compile
 # Press F5 in VS Code to launch Extension Development Host
@@ -172,8 +172,8 @@ Cloudflare Quick Tunnel URLs are temporary. If the tunnel process stops, the URL
 We welcome contributions! 🎉
 
 ```bash
-git clone https://github.com/worldnote-org/OpenTunnel
-cd OpenTunnel
+git clone https://github.com/worldnote-org/worldnote-tunnel
+cd worldnote-tunnel
 npm install
 npm run compile
 # Press F5 to launch Extension Development Host
