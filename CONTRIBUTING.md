@@ -1,6 +1,6 @@
-# Contributing to OpenTunnel
+# Contributing to WorldNote Tunnel
 
-First off, thank you for considering contributing to OpenTunnel! It's people like you that make OpenTunnel such a great tool.
+First off, thank you for considering contributing to WorldNote Tunnel! It's people like you that make WorldNote Tunnel such a great tool.
 
 ## Code of Conduct
 

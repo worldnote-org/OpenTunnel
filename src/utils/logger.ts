@@ -1,5 +1,5 @@
 /**
- * Logger utility for OpenTunnel
+ * Logger utility for WorldNote Tunnel
  */
 
 import * as vscode from 'vscode';
@@ -10,7 +10,7 @@ export class Logger {
 
     constructor(name: string) {
         this.prefix = name;
-        this.outputChannel = vscode.window.createOutputChannel('OpenTunnel', { log: true });
+        this.outputChannel = vscode.window.createOutputChannel('WorldNote Tunnel', { log: true });
     }
 
     private formatMessage(level: string, message: string): string {

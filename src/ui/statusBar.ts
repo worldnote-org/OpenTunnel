@@ -26,7 +26,7 @@ export class StatusBarManager implements vscode.Disposable {
     }
 
     setDisconnected(): void {
-        this.statusBarItem.text = '$(radio-tower) OpenTunnel';
+        this.statusBarItem.text = '$(radio-tower) WorldNote Tunnel';
         this.statusBarItem.tooltip = 'Click to start a tunnel';
         this.statusBarItem.command = 'opentunnel.startTunnel';
         this.statusBarItem.backgroundColor = undefined;
@@ -49,7 +49,7 @@ export class StatusBarManager implements vscode.Disposable {
     setConnected(publicUrl: string, localPort: number): void {
         this.statusBarItem.text = `$(broadcast) :${localPort} → Online`;
         this.statusBarItem.tooltip = new vscode.MarkdownString(
-            `**OpenTunnel Active**\n\n` +
+            `**WorldNote Tunnel Active**\n\n` +
             `🌐 ${publicUrl}\n\n` +
             `📡 localhost:${localPort}\n\n` +
             `_Click to copy URL_`

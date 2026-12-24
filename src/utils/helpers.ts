@@ -1,5 +1,5 @@
 /**
- * Helper utilities for OpenTunnel
+ * Helper utilities for WorldNote Tunnel
  */
 
 import * as crypto from 'crypto';

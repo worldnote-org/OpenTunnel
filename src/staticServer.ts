@@ -243,7 +243,7 @@ export class StaticServer extends EventEmitter {
                         <h1>404 Not Found</h1>
                         <p>The requested file was not found: ${pathname}</p>
                         <hr>
-                        <p><small>OpenTunnel Static Server</small></p>
+                        <p><small>WorldNote Tunnel Static Server</small></p>
                     </body>
                     </html>
                 `);

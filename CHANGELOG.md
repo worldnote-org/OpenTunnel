@@ -1,5 +1,10 @@
 # Changelog
 
+## WorldNote edition — 2.0.0
+
+- Relaunched OpenTunnel as WorldNote Tunnel under `worldnote.worldnote-tunnel`.
+- Existing command IDs and settings keys are retained. Legacy extension users should disable or uninstall the previous edition before switching.
+
 All notable changes to the OpenTunnel extension will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),

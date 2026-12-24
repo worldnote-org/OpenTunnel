@@ -1,5 +1,5 @@
 /**
- * OpenTunnel - Expose Localhost Without Lock-In
+ * WorldNote Tunnel - Expose Localhost Without Lock-In
  * 
  * Main extension entry point
  */
@@ -23,8 +23,8 @@ let staticServerManager: StaticServerManager;
 let extensionContext: vscode.ExtensionContext;
 
 export function activate(context: vscode.ExtensionContext): void {
-    logger = new Logger('OpenTunnel');
-    logger.info('OpenTunnel extension is activating...');
+    logger = new Logger('WorldNote Tunnel');
+    logger.info('WorldNote Tunnel extension is activating...');
 
     extensionContext = context;
 
@@ -96,7 +96,7 @@ export function activate(context: vscode.ExtensionContext): void {
 
     tunnelManager.onTunnelError((error: any) => {
         statusBarManager.setError(error.message);
-        vscode.window.showErrorMessage(`OpenTunnel Error: ${error.message}`);
+        vscode.window.showErrorMessage(`WorldNote Tunnel Error: ${error.message}`);
     });
 
     tunnelManager.onRequestReceived((request: any) => {
@@ -112,7 +112,7 @@ export function activate(context: vscode.ExtensionContext): void {
         tunnelManager
     );
 
-    logger.info('OpenTunnel extension activated successfully!');
+    logger.info('WorldNote Tunnel extension activated successfully!');
 }
 
 async function startTunnel(): Promise<void> {
@@ -317,7 +317,7 @@ async function startStaticTunnel(): Promise<void> {
     
     const selection = await vscode.window.showQuickPick(options, {
         placeHolder: 'Select folder to serve as static website',
-        title: 'OpenTunnel: Start Static Server'
+        title: 'WorldNote Tunnel: Start Static Server'
     });
     
     if (!selection) {
@@ -409,7 +409,7 @@ function showStatus(): void {
     const tunnels = tunnelManager.getActiveTunnels();
     
     if (tunnels.length === 0) {
-        vscode.window.showInformationMessage('No active tunnels. Use "OpenTunnel: Start Tunnel" to create one.');
+        vscode.window.showInformationMessage('No active tunnels. Use "WorldNote Tunnel: Start Tunnel" to create one.');
         return;
     }
 
@@ -496,7 +496,7 @@ async function openInBrowser(item?: any): Promise<void> {
 function showDashboard(context: vscode.ExtensionContext): void {
     const panel = vscode.window.createWebviewPanel(
         'opentunnelDashboard',
-        'OpenTunnel Dashboard',
+        'WorldNote Tunnel Dashboard',
         vscode.ViewColumn.One,
         {
             enableScripts: true,
@@ -559,7 +559,7 @@ function getDashboardHtml(tunnels: any[], requests: any[]): string {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OpenTunnel Dashboard</title>
+    <title>WorldNote Tunnel Dashboard</title>
     <style>
         body {
             font-family: var(--vscode-font-family);
@@ -627,7 +627,7 @@ function getDashboardHtml(tunnels: any[], requests: any[]): string {
     </style>
 </head>
 <body>
-    <h1>🚀 OpenTunnel Dashboard</h1>
+    <h1>🚀 WorldNote Tunnel Dashboard</h1>
     <button class="refresh-btn" onclick="refresh()">🔄 Refresh</button>
     
     <h2>Active Tunnels</h2>
@@ -685,7 +685,7 @@ function getDashboardHtml(tunnels: any[], requests: any[]): string {
 }
 
 export function deactivate(): void {
-    logger?.info('OpenTunnel extension is deactivating...');
+    logger?.info('WorldNote Tunnel extension is deactivating...');
     
     // Stop all static servers
     if (staticServerManager) {

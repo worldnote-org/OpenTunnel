@@ -1,6 +1,6 @@
 {
-  "name": "opentunnel",
-  "displayName": "OpenTunnel",
+  "name": "worldnote-tunnel",
+  "displayName": "WorldNote Tunnel",
   "description": "Expose your localhost to the internet instantly — powered by Cloudflare Tunnel. No accounts, no limits, no tracking.",
   "version": "2.0.0",
   "publisher": "worldnote",
@@ -38,55 +38,55 @@
       {
         "command": "opentunnel.startTunnel",
         "title": "Start Tunnel",
-        "category": "OpenTunnel",
+        "category": "WorldNote Tunnel",
         "icon": "$(radio-tower)"
       },
       {
         "command": "opentunnel.startStaticTunnel",
         "title": "Start Tunnel (Static Files)",
-        "category": "OpenTunnel",
+        "category": "WorldNote Tunnel",
         "icon": "$(folder)"
       },
       {
         "command": "opentunnel.stopTunnel",
         "title": "Stop Tunnel",
-        "category": "OpenTunnel",
+        "category": "WorldNote Tunnel",
         "icon": "$(debug-stop)"
       },
       {
         "command": "opentunnel.stopAllTunnels",
         "title": "Stop All Tunnels",
-        "category": "OpenTunnel",
+        "category": "WorldNote Tunnel",
         "icon": "$(stop-circle)"
       },
       {
         "command": "opentunnel.showStatus",
         "title": "Show Tunnel Status",
-        "category": "OpenTunnel",
+        "category": "WorldNote Tunnel",
         "icon": "$(info)"
       },
       {
         "command": "opentunnel.copyUrl",
         "title": "Copy Tunnel URL",
-        "category": "OpenTunnel",
+        "category": "WorldNote Tunnel",
         "icon": "$(copy)"
       },
       {
         "command": "opentunnel.openInBrowser",
         "title": "Open Tunnel in Browser",
-        "category": "OpenTunnel",
+        "category": "WorldNote Tunnel",
         "icon": "$(link-external)"
       },
       {
         "command": "opentunnel.showDashboard",
         "title": "Show Dashboard",
-        "category": "OpenTunnel",
+        "category": "WorldNote Tunnel",
         "icon": "$(dashboard)"
       },
       {
         "command": "opentunnel.refreshTunnels",
         "title": "Refresh Tunnels",
-        "category": "OpenTunnel",
+        "category": "WorldNote Tunnel",
         "icon": "$(refresh)"
       }
     ],
@@ -94,7 +94,7 @@
       "activitybar": [
         {
           "id": "opentunnel",
-          "title": "OpenTunnel",
+          "title": "WorldNote Tunnel",
           "icon": "$(radio-tower)"
         }
       ]
@@ -105,13 +105,13 @@
           "id": "opentunnel.tunnels",
           "name": "Active Tunnels",
           "icon": "$(radio-tower)",
-          "contextualTitle": "OpenTunnel"
+          "contextualTitle": "WorldNote Tunnel"
         },
         {
           "id": "opentunnel.requests",
           "name": "Recent Requests",
           "icon": "$(list-unordered)",
-          "contextualTitle": "OpenTunnel"
+          "contextualTitle": "WorldNote Tunnel"
         }
       ]
     },
@@ -194,7 +194,7 @@
       ]
     },
     "configuration": {
-      "title": "OpenTunnel",
+      "title": "WorldNote Tunnel",
       "properties": {
         "opentunnel.defaultPort": {
           "type": "number",

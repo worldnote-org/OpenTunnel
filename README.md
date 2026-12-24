@@ -1,10 +1,10 @@
-# OpenTunnel
+# WorldNote Tunnel
 
-> **WorldNote migration:** This project is maintained by [WorldNote](https://worldnote.in). The WorldNote edition uses the extension ID `worldnote.opentunnel`, replacing [`codewithmishu.opentunnel`](https://marketplace.visualstudio.com/items?itemName=codewithmishu.opentunnel). When installing the WorldNote edition, disable or uninstall the legacy extension to avoid duplicate commands. Existing settings keys are retained; extension-specific stored state may require migration.
+> **WorldNote migration:** WorldNote Tunnel (formerly OpenTunnel) is maintained by [WorldNote](https://worldnote.in). The WorldNote edition uses the extension ID `worldnote.worldnote-tunnel`, replacing [`codewithmishu.opentunnel`](https://marketplace.visualstudio.com/items?itemName=codewithmishu.opentunnel). [Install the WorldNote edition](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-tunnel). When installing the WorldNote edition, disable or uninstall the legacy extension to avoid duplicate commands. Existing settings keys are retained; extension-specific stored state may require migration.
 
 
 <p align="center">
-  <img src="assets/icon.png" alt="OpenTunnel Logo" width="128" height="128">
+  <img src="assets/icon.png" alt="WorldNote Tunnel Logo" width="128" height="128">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ---
 
-**OpenTunnel** is a free and open-source VS Code extension that turns your local development server into a public HTTPS URL — instantly. Powered by Cloudflare's free Quick Tunnels.
+**WorldNote Tunnel** is a free and open-source VS Code extension that turns your local development server into a public HTTPS URL — instantly. Powered by Cloudflare's free Quick Tunnels.
 
 - ✅ **No accounts** — no sign-up, no API keys
 - ✅ **No relay server** — direct Cloudflare tunnel, nothing to deploy
@@ -52,7 +52,7 @@
 ### From VSIX
 
 ```bash
-code --install-extension opentunnel-2.0.0.vsix
+code --install-extension worldnote-tunnel-2.0.0.vsix
 ```
 
 ### From Source
@@ -69,9 +69,9 @@ npm run compile
 
 ### Starting a Tunnel
 
-1. **Command Palette**: Press `Ctrl+Shift+P` / `Cmd+Shift+P` and type "OpenTunnel: Start Tunnel"
-2. **Activity Bar**: Click the OpenTunnel icon in the sidebar and use the "Start Tunnel" button
-3. **Status Bar**: Click the "OpenTunnel" item
+1. **Command Palette**: Press `Ctrl+Shift+P` / `Cmd+Shift+P` and type "WorldNote Tunnel: Start Tunnel"
+2. **Activity Bar**: Click the WorldNote Tunnel icon in the sidebar and use the "Start Tunnel" button
+3. **Status Bar**: Click the "WorldNote Tunnel" item
 
 The extension will:
 1. Auto-detect running servers on your machine
@@ -83,17 +83,17 @@ The extension will:
 
 Want to share a folder of HTML/CSS/JS files?
 
-1. Run "OpenTunnel: Start Tunnel (Static Files)"
+1. Run "WorldNote Tunnel: Start Tunnel (Static Files)"
 2. Pick a folder
 3. Choose Regular or SPA mode
 4. Get your public URL!
 
 ### Managing Tunnels
 
-- **Copy URL**: Click the copy icon or use "OpenTunnel: Copy URL"
+- **Copy URL**: Click the copy icon or use "WorldNote Tunnel: Copy URL"
 - **Open in Browser**: Click the browser icon
 - **Stop Tunnel**: Use the stop button in the sidebar
-- **Dashboard**: Run "OpenTunnel: Show Dashboard" for a full overview
+- **Dashboard**: Run "WorldNote Tunnel: Show Dashboard" for a full overview
 
 ### Configuration
 
@@ -135,19 +135,19 @@ Want to share a folder of HTML/CSS/JS files?
 
 | Command | Description |
 |---------|-------------|
-| `OpenTunnel: Start Tunnel` | Expose a running server |
-| `OpenTunnel: Start Tunnel (Static Files)` | Serve a folder as a website |
-| `OpenTunnel: Stop Tunnel` | Stop a specific tunnel |
-| `OpenTunnel: Stop All Tunnels` | Stop all active tunnels |
-| `OpenTunnel: Copy URL` | Copy tunnel URL to clipboard |
-| `OpenTunnel: Open in Browser` | Open tunnel URL in browser |
-| `OpenTunnel: Show Status` | Show current tunnel status |
-| `OpenTunnel: Show Dashboard` | Open the dashboard webview |
+| `WorldNote Tunnel: Start Tunnel` | Expose a running server |
+| `WorldNote Tunnel: Start Tunnel (Static Files)` | Serve a folder as a website |
+| `WorldNote Tunnel: Stop Tunnel` | Stop a specific tunnel |
+| `WorldNote Tunnel: Stop All Tunnels` | Stop all active tunnels |
+| `WorldNote Tunnel: Copy URL` | Copy tunnel URL to clipboard |
+| `WorldNote Tunnel: Open in Browser` | Open tunnel URL in browser |
+| `WorldNote Tunnel: Show Status` | Show current tunnel status |
+| `WorldNote Tunnel: Show Dashboard` | Open the dashboard webview |
 
 ## Security
 
 - **Temporary URLs**: Each tunnel gets a random URL, discarded when stopped
-- **No data logging**: Traffic flows directly through Cloudflare — OpenTunnel stores nothing
+- **No data logging**: Traffic flows directly through Cloudflare — WorldNote Tunnel stores nothing
 - **Open source**: Audit the entire codebase
 - **Local only**: `cloudflared` runs on your machine, no cloud servers to manage
 

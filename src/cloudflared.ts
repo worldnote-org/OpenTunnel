@@ -176,7 +176,7 @@ export async function ensureCloudflared(context: vscode.ExtensionContext): Promi
 
     // Need to download — ask user
     const choice = await vscode.window.showInformationMessage(
-        'OpenTunnel needs to download cloudflared (~30MB, one-time). This enables free, unlimited tunnels.',
+        'WorldNote Tunnel needs to download cloudflared (~30MB, one-time). This enables free, unlimited tunnels.',
         'Download Now',
         'Cancel'
     );

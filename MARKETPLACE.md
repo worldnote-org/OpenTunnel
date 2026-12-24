@@ -44,7 +44,7 @@ Replace `opentunnel-relay.onrender.com` with your actual Render URL in these fil
 
 1. Compile: `npm run compile`
 2. Press F5 → Extension Development Host opens
-3. Run "OpenTunnel: Start Tunnel" 
+3. Run "WorldNote Tunnel: Start Tunnel" 
 4. Should connect to your deployed relay (not localhost)
 5. Test the public URL from your phone
 
@@ -85,9 +85,9 @@ For most users this is perfect. If you get huge adoption, upgrade to Render's $7
 
 ## User Experience Flow
 
-1. User finds "OpenTunnel" on VS Code marketplace
+1. User finds "WorldNote Tunnel" on VS Code marketplace
 2. User clicks Install → extension installs in seconds
-3. User runs "OpenTunnel: Start Tunnel" → auto-detects local servers
+3. User runs "WorldNote Tunnel: Start Tunnel" → auto-detects local servers
 4. Extension connects to YOUR relay server → generates public URL
 5. User shares URL → works from any device worldwide
 

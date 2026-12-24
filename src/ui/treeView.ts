@@ -1,5 +1,5 @@
 /**
- * TreeView Providers for OpenTunnel
+ * TreeView Providers for WorldNote Tunnel
  */
 
 import * as vscode from 'vscode';
