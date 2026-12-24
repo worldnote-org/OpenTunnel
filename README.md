@@ -1,5 +1,8 @@
 # OpenTunnel
 
+> **WorldNote migration:** This project is maintained by [WorldNote](https://worldnote.in). The replacement extension ID is `worldnote.opentunnel` (release pending). Until it is published, use the [existing VS Code Marketplace listing](https://marketplace.visualstudio.com/items?itemName=codewithmishu.opentunnel). After the replacement is available, install it and disable or uninstall the legacy extension to avoid duplicate commands. Your existing settings keys are retained; extension-specific stored state may require migration.
+
+
 <p align="center">
   <img src="assets/icon.png" alt="OpenTunnel Logo" width="128" height="128">
 </p>
@@ -55,7 +58,7 @@ code --install-extension opentunnel-2.0.0.vsix
 ### From Source
 
 ```bash
-git clone https://github.com/CodeWithMishu/OpenTunnel
+git clone https://github.com/worldnote-org/OpenTunnel
 cd OpenTunnel
 npm install
 npm run compile
@@ -169,7 +172,7 @@ Cloudflare Quick Tunnel URLs are temporary. If the tunnel process stops, the URL
 We welcome contributions! 🎉
 
 ```bash
-git clone https://github.com/CodeWithMishu/OpenTunnel
+git clone https://github.com/worldnote-org/OpenTunnel
 cd OpenTunnel
 npm install
 npm run compile
@@ -189,7 +192,7 @@ MIT License — See [LICENSE](LICENSE) file.
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/CodeWithMishu">CodeWithMishu</a>
+  Maintained by <a href="https://worldnote.in">WorldNote</a>
 </p>
 
 <p align="center">
