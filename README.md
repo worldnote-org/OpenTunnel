@@ -1,5 +1,13 @@
 # WorldNote Tunnel
 
+Share a local development server or static preview through a temporary public HTTPS URL using Cloudflare Quick Tunnels. Useful for demos, webhook testing and testing your work on other devices.
+
+[Install from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-tunnel) · [Report an issue](https://github.com/worldnote-org/worldnote-tunnel/issues) · [WorldNote](https://worldnote.in)
+
+```bash
+code --install-extension worldnote.worldnote-tunnel
+```
+
 > **WorldNote migration:** WorldNote Tunnel (formerly OpenTunnel) is maintained by [WorldNote](https://worldnote.in). The WorldNote edition uses the extension ID `worldnote.worldnote-tunnel`, replacing [`codewithmishu.opentunnel`](https://marketplace.visualstudio.com/items?itemName=codewithmishu.opentunnel). [Install the WorldNote edition](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-tunnel). When installing the WorldNote edition, disable or uninstall the legacy extension to avoid duplicate commands. Existing settings keys are retained; extension-specific stored state may require migration.
 
 
@@ -27,12 +35,12 @@
 
 ---
 
-**WorldNote Tunnel** is a free and open-source VS Code extension that turns your local development server into a public HTTPS URL — instantly. Powered by Cloudflare's free Quick Tunnels.
+**WorldNote Tunnel** is a free and open-source VS Code extension that turns your local development server into a public HTTPS URL. Powered by Cloudflare's free Quick Tunnels.
 
 - ✅ **No accounts** — no sign-up, no API keys
-- ✅ **No relay server** — direct Cloudflare tunnel, nothing to deploy
+- ✅ **No WorldNote relay server** — Cloudflare handles the tunnel
 - ✅ **Free HTTPS** — every URL is `https://`
-- ✅ **Works with ALL frameworks** — React, Vite, Next.js, Django, Flask, Express, anything
+- ✅ **Works with many local HTTP servers** — React, Vite, Next.js, Django, Flask, Express and more
 - ✅ **Zero configuration** — just click and share
 
 ## Features
@@ -45,14 +53,14 @@
 | 📁 **Static file serving** | Serve any folder as a website with one click |
 | 📊 **Live request monitor** | See incoming HTTP requests in real-time |
 | 📋 **Dashboard** | Full overview of all active tunnels |
-| 🔌 **Works with everything** | React, Vue, Vite, Next.js, Express, Django, Flask, Rails, PHP... |
+| 🔌 **Framework-friendly** | React, Vue, Vite, Next.js, Express, Django, Flask, Rails, PHP... |
 
 ## Installation
 
 ### From VSIX
 
 ```bash
-code --install-extension worldnote-tunnel-2.0.0.vsix
+code --install-extension worldnote-tunnel-2.0.1.vsix
 ```
 
 ### From Source
@@ -121,15 +129,19 @@ Want to share a folder of HTML/CSS/JS files?
 1. The extension starts `cloudflared tunnel --url http://localhost:PORT`
 2. Cloudflare assigns a free public URL (e.g., `https://happy-cat-abc123.trycloudflare.com`)
 3. All traffic flows through Cloudflare's edge network → your machine
-4. No relay server, no middleman, no data stored
+4. No WorldNote-operated relay server; traffic passes through Cloudflare
+
+### Quick Tunnel limits
+
+Cloudflare Quick Tunnels are designed for development and testing, not production hosting. They currently support up to 200 concurrent in-flight requests, do not support Server-Sent Events (SSE), and use temporary hostnames. See [Cloudflare Quick Tunnel documentation](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/) for current limits.
 
 ### Why Cloudflare Quick Tunnels?
 
-- **Free forever** — Cloudflare's Quick Tunnels require no account and are completely free
-- **Subdomain-based** — Your app runs at the root `/`, so ALL frameworks work perfectly
+- **Free Quick Tunnels** — Cloudflare currently offers temporary tunnels without requiring an account for basic use
+- **Subdomain-based** — Your app runs at the root `/`; compatibility depends on your server and framework configuration
 - **HTTPS included** — Every tunnel gets automatic TLS
 - **Fast** — Traffic goes through Cloudflare's global edge network
-- **Reliable** — Backed by Cloudflare's infrastructure
+- **For development** — temporary hostnames, no uptime guarantee
 
 ## Commands
 
@@ -147,7 +159,7 @@ Want to share a folder of HTML/CSS/JS files?
 ## Security
 
 - **Temporary URLs**: Each tunnel gets a random URL, discarded when stopped
-- **No data logging**: Traffic flows directly through Cloudflare — WorldNote Tunnel stores nothing
+- **Request monitoring**: The extension provides local request visibility; traffic passes through Cloudflare and is subject to its policies
 - **Open source**: Audit the entire codebase
 - **Local only**: `cloudflared` runs on your machine, no cloud servers to manage
 
@@ -198,3 +210,9 @@ MIT License — See [LICENSE](LICENSE) file.
 <p align="center">
   <strong>⭐ Star this repo if you find it helpful!</strong>
 </p>
+
+## More WorldNote developer tools
+
+- [WorldNote Commit](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-commit)
+- [WorldNote Theme](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-theme)
+- [WorldNote Launch](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-launch)

@@ -1,8 +1,8 @@
 {
   "name": "worldnote-tunnel",
   "displayName": "WorldNote Tunnel",
-  "description": "Expose your localhost to the internet instantly — powered by Cloudflare Tunnel. No accounts, no limits, no tracking.",
-  "version": "2.0.0",
+  "description": "Share localhost with a temporary public HTTPS URL using Cloudflare Quick Tunnels. One-click tunneling, server detection, static hosting and request monitoring.",
+  "version": "2.0.1",
   "publisher": "worldnote",
   "license": "MIT",
   "icon": "assets/icon.png",
@@ -18,16 +18,25 @@
     "Debuggers"
   ],
   "keywords": [
-    "tunnel",
     "localhost",
-    "ngrok",
+    "tunnel",
     "cloudflare",
-    "expose",
-    "https",
+    "cloudflare tunnel",
+    "cloudflared",
+    "quick tunnel",
     "public url",
-    "share",
-    "development",
-    "cloudflared"
+    "https",
+    "port forwarding",
+    "local development",
+    "webhook testing",
+    "mobile testing",
+    "share localhost",
+    "remote preview",
+    "static files",
+    "development server",
+    "ngrok alternative",
+    "opentunnel",
+    "worldnote"
   ],
   "activationEvents": [
     "onStartupFinished"

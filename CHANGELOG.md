@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1
+
+- Improve Marketplace description, relevant search keywords, installation guidance and product documentation.
+- Clarify behavior and limitations; no changes to runtime functionality or extension IDs.
+
 ## WorldNote edition — 2.0.0
 
 - Relaunched OpenTunnel as WorldNote Tunnel under `worldnote.worldnote-tunnel`.
